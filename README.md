@@ -4,7 +4,9 @@
 
 I turn everyday business processes into working software: sales pipelines, helpdesks, product stores with admin panels, and tools that send messages on WhatsApp.
 
-**Portfolio:** [dev-santhosh-steven.github.io](https://dev-santhosh-steven.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-dev--santhosh--steven.github.io-e63323?style=for-the-badge)](https://dev-santhosh-steven.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Santhosh_Jagadish-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santhosh-jagadish-272310299/)
+[![Email](https://img.shields.io/badge/Email-santhoshsandy1505@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:santhoshsandy1505@gmail.com)
 
 ### Tech stack
 
